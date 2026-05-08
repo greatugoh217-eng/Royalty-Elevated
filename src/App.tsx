@@ -69,7 +69,7 @@ const CATEGORIES = [
     id: 'quarter-zips',
     title: 'Quarter Zips',
     description: 'Retro pullovers and vintage sport layers for that timeless look.',
-    image: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?auto=format&fit=crop&w=800&q=80',
   },
   {
     id: 'hoodies',
@@ -213,7 +213,7 @@ export default function App() {
                 Premium Thrift Curation
               </span>
               <h2 className="text-5xl md:text-8xl font-bold text-white leading-[0.9] tracking-tighter mb-8">
-                ROYALTY <br /> ELEVATED
+                ROYALITY <br /> ELEVATED
               </h2>
               <p className="text-lg md:text-xl text-white/90 mb-10 leading-relaxed font-medium">
                 Welcome to Julie's Thrift Stall — curating timeless vintage, baggy streetwear, and retro finds for the Nigerian style icon.
@@ -227,6 +227,8 @@ export default function App() {
                 </a>
                 <a 
                   href="https://wa.me/2349164425994" 
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition-all"
                 >
                   Message Julie
@@ -326,6 +328,8 @@ export default function App() {
                   </p>
                   <a 
                     href="https://wa.me/2349164425994" 
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-sm font-bold border-b-2 border-[#8b5e3c] pb-1 hover:gap-3 transition-all"
                   >
                     Check Availability <ChevronRight size={14} />
